@@ -1,6 +1,6 @@
 # Spiegazione dei vari codici:
 
-## *  **?PhP **
+## *  **PhP**
  Apre una porta seriale e legge via via ogni riga, controllando che sia presente tutto il codice necessario e che sia tutto apposto, inoltre, rimuove automaticamente i caratteri inutli e prende in entrata la data del sistema.
 
 ## *  **Index.html**
